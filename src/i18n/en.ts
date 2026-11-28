@@ -113,6 +113,8 @@ export const EN: Dict = {
       post: '.',
     },
     lede: 'We bring current treatment for breast cancer surgery, breast-conserving and oncoplastic surgery and benign breast conditions together with a plan shaped around each patient. What happens next is explained before it is done.',
+    intro:
+      'With more than 25 years of surgical experience and over 10,000 operations, Prof. Dr. Burhan Mayir diagnoses and treats breast diseases in Antalya. He applies current scientific approaches and innovative surgical techniques in breast cancer surgery, breast-conserving surgery, oncoplastic breast surgery and in the treatment of benign breast conditions such as cysts, lumps and infections. With more than 70 scientific articles in national and international peer-reviewed journals and over 100 congress presentations, Prof. Dr. Burhan Mayir combines academic knowledge with clinical experience to offer each patient a treatment tailored to them. He personally manages the assessment, surgical treatment and follow-up of his patients at his own practice in Antalya.',
     heroAlt: 'Prof. Burhan Mayir, MD at his practice in Antalya',
     topicsButton: 'Conditions',
 
