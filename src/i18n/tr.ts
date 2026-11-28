@@ -121,8 +121,7 @@ export const TR = {
       em2: 'size özel',
       post: ' bir yol haritasıyla.',
     },
-    lede: 'Meme kanseri cerrahisi, meme koruyucu ve onkoplastik cerrahi ile iyi huylu meme hastalıklarında güncel tedavi yöntemlerini her hastanın kendi tablosuna göre planlıyoruz. Hangi adımın neden atıldığını önce anlatıyor, sonra uyguluyoruz.',
-    intro:
+    lede:
       "Prof. Dr. Burhan Mayir, 25 yılı aşkın cerrahi deneyimi ve 10.000'den fazla operasyon tecrübesiyle meme hastalıklarının tanı ve tedavisinde Antalya'da hizmet vermektedir. Meme kanseri cerrahisi, meme koruyucu cerrahi, onkoplastik meme cerrahisi ile memede kist, kitle ve enfeksiyon gibi iyi huylu meme hastalıklarının tedavisinde güncel bilimsel yaklaşımları ve yenilikçi cerrahi yöntemleri uygulamaktadır. Ulusal ve uluslararası hakemli dergilerde yayımlanmış 70'in üzerinde bilimsel makalesi ve 100'den fazla kongre bildirisi bulunan Prof. Dr. Burhan Mayir, akademik birikimini klinik deneyimiyle birleştirerek hastalarına özel tedavi seçenekleri sunmaktadır. Hastalarının değerlendirme, cerrahi tedavi ve takip süreçlerini Antalya'daki kendi muayenehanesinde bizzat yürütmektedir.",
     heroAlt: "Prof. Dr. Burhan Mayir, Antalya'daki muayenehanesinde",
     topicsButton: 'Hastalıklar',
