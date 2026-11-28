@@ -163,8 +163,8 @@ export const TR = {
     fieldsHead: 'İlgi alanları',
     fields:
       'Meme kanseri cerrahisi · Meme koruyucu cerrahi · Onkoplastik meme cerrahisi · Meme rekonstrüksiyonu · İyi huylu meme hastalıkları · Genel cerrahi',
-    mainSiteText: 'Genel cerrahi ve obezite cerrahisi alanındaki çalışmalarım için:',
-    mainSiteLabel: 'burhanmayir.com →',
+    mainSiteText: 'Kişisel web sitesi:',
+    mainSiteLabel: 'burhanmayir.com',
     mainSiteUrl: 'https://www.burhanmayir.com/',
 
     timelineTitle: 'Eğitim ve görevler',

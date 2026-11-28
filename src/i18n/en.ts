@@ -154,8 +154,8 @@ export const EN: Dict = {
     fieldsHead: 'Areas of interest',
     fields:
       'Breast cancer surgery · Breast-conserving surgery · Oncoplastic breast surgery · Breast reconstruction · Benign breast conditions · General surgery',
-    mainSiteText: 'For my work in general surgery and obesity surgery:',
-    mainSiteLabel: 'burhanmayir.com →',
+    mainSiteText: 'Personal website:',
+    mainSiteLabel: 'burhanmayir.com',
     mainSiteUrl: 'https://www.burhanmayir.com/en/',
 
     timelineTitle: 'Training and appointments',
